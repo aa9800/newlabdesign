@@ -1,1 +1,11 @@
-{}
+{
+  "title": "labweb",
+  "description": "Streamline biotechnology lab operations with a sophisticated dashboard that monitors an autonomous AI robot, manages inventory, and ensures safety.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
