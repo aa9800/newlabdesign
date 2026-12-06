@@ -24,7 +24,7 @@ Figma Make로 생성한 연구실 물품 관리 웹앱의 화면 디자인 프�
 
 ## 실행
 
-키나 서버는 필요 없다. Node.js 22 이상이 필요하다 (`.mise.toml`은 pnpm 10을 지정).
+API 키나 별도 백엔드는 필요 없고, 로컬에서는 Vite 개발 서버만 띄운다. Node.js 22 이상이 필요하다 (`.mise.toml`은 pnpm 10을 지정).
 
 ```bash
 pnpm install
