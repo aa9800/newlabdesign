@@ -1432,11 +1432,11 @@ function Admin({ onNavigate }: { onNavigate: (s: Section) => void }) {
           <div className="p-5 border-b border-[#F0F0F0]"><Label>Registered Members</Label></div>
           <div className="divide-y divide-[#F0F0F0]">
             {[
-              { name: "Dr. Park Jihoon", email: "jihoon@labbot.io", role: "Researcher", rentals: 12, overdue: 1 },
-              { name: "Kim Soyeon", email: "soyeon@labbot.io", role: "Student", rentals: 4, overdue: 0 },
-              { name: "Dr. Lena Fischer", email: "lena@labbot.io", role: "PI", rentals: 28, overdue: 0 },
-              { name: "James Okafor", email: "james@labbot.io", role: "Technician", rentals: 7, overdue: 0 },
-              { name: "Dr. Yuki Tanaka", email: "yuki@labbot.io", role: "Researcher", rentals: 19, overdue: 0 },
+              { name: "Dr. Park Jihoon", email: "jihoon@example.com", role: "Researcher", rentals: 12, overdue: 1 },
+              { name: "Kim Soyeon", email: "soyeon@example.com", role: "Student", rentals: 4, overdue: 0 },
+              { name: "Dr. Lena Fischer", email: "lena@example.com", role: "PI", rentals: 28, overdue: 0 },
+              { name: "James Okafor", email: "james@example.com", role: "Technician", rentals: 7, overdue: 0 },
+              { name: "Dr. Yuki Tanaka", email: "yuki@example.com", role: "Researcher", rentals: 19, overdue: 0 },
             ].map(({ name, email, role, rentals, overdue }) => (
               <div key={email} className="flex items-center gap-4 px-5 py-4 hover:bg-[#FAFAF8] transition-colors">
                 <div className="w-8 h-8 rounded-full bg-[#F0F0EE] flex items-center justify-center font-mono text-xs text-[#888]">{name[0]}{name.split(" ").slice(-1)[0][0]}</div>

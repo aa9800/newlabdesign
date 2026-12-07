@@ -1,6 +1,6 @@
 # newlabdesign (RazBot Lab OS UI prototype)
 
-**English summary.** A front-end design prototype generated with Figma Make (React 19, Vite, Tailwind CSS 4) for a lab-equipment management web app with a rental robot called RazBot. It has seven screens (dashboard, item catalog and reservation, my page, virtual lab floor view, security cameras, robot navigation, admin). All data is hard-coded sample data in `src/App.tsx`; there is no backend, login or database. Status: design exploration from 2026-08-29, not developed further.
+**English summary.** A front-end design prototype generated with Figma Make (React 19, Vite, Tailwind CSS 4) for a lab-equipment management web app with a rental robot called RazBot. It has seven screens (dashboard, item catalog and reservation, my page, virtual lab floor view, security cameras, robot navigation, admin). All data is hard-coded sample data in `src/App.tsx` (only the clock, uptime counter and robot position move in the browser); there is no backend, login or database. Reservation, scanning and robot controls are demo-only, and the chat widget picks canned replies by keyword. Status: design exploration from 2026-08-29, not developed further.
 
 ---
 
@@ -24,7 +24,7 @@ Figma Make로 생성한 연구실 물품 관리 웹앱의 화면 디자인 프�
 
 ## 실행
 
-API 키나 별도 백엔드는 필요 없고, 로컬에서는 Vite 개발 서버만 띄운다. Node.js 22 이상이 필요하다 (`.mise.toml`은 pnpm 10을 지정).
+API 키나 별도 백엔드는 필요 없고, 로컬에서는 Vite 개발 서버만 띄운다. Node.js 22.12 이상(또는 20.19 이상)이 필요하다 (`.mise.toml`은 pnpm 10을 지정).
 
 ```bash
 pnpm install
@@ -45,7 +45,7 @@ pnpm dev
 
 ## 상태와 한계
 
-- 명세서의 로그인과 DB 연동은 이 프로토타입에 없다. AI 챗봇은 떠 있는 채팅 위젯 UI만 있고 언어 모델 호출 코드는 없다(`fetch` 없음). 화면과 상호작용(탭 전환, 필터, 선택)만 있다.
+- 명세서의 로그인과 DB 연동은 이 프로토타입에 없다. AI 챗봇은 떠 있는 채팅 위젯 UI만 있고 언어 모델 호출 코드는 없다(`fetch` 없음). 미리 써 둔 답을 키워드로 골라 보여 주며, 위젯의 "Powered by Gemini" 표시는 실제 연결이 아니다. 예약·반납 버튼은 알림만 띄우고, QR 스캔과 로봇 제어는 시연용 동작이며, 상태 변경은 새로 고치면 사라진다. 시계, 가동 시간, 로봇 위치만 브라우저에서 움직인다.
 - 화면 전환은 상태 값으로만 하며 URL 라우팅이 없다.
 - `src/App.tsx`는 약 100 KB 단일 파일이다.
-- Figma Make가 생성한 코드로, 커밋은 3개(2026-08-29)다.
+- 코드는 2026-08-29에 Figma Make가 만든 커밋 3개이고, 이후 커밋은 문서와 화면 캡처 추가다.
